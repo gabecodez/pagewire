@@ -1,0 +1,11 @@
+{
+  "directory": {
+    "url": "https://gabecodez.github.io/pagewire/",
+    "row": ".station",
+    "fields": {
+      "name": ".name",
+      "elevation": ".elevation",
+      "status": ".signal"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "pagewire",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn permitted web pages into local JSON endpoints with a browser agent",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "login": "node src/cli.js login",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "1.66.1"
+  }
+}

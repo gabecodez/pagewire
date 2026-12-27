@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pagewire — Turn websites into APIs</title>
+    <meta
+      name="description"
+      content="Pagewire is an open-source browser agent that reads websites you can access and serves the fields you choose through a local JSON API."
+    />
+    <meta name="theme-color" content="#a1d9ff" />
+    <meta property="og:title" content="Pagewire — Turn websites into APIs" />
+    <meta
+      property="og:description"
+      content="A local, open-source browser agent for the web without an API."
+    />
+    <meta
+      property="og:image"
+      content="https://gabecodez.github.io/pagewire/valley.png"
+    />
+    <link rel="icon" href="dish.svg" />
+    <link
+      rel="preload"
+      href="geist.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M4 12h16m-7-7 7 7-7 7" />
+      </symbol>
+      <symbol id="external" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M6 5h13v13" />
+      </symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path
+          d="M6 4a1 1 0 0 1 1.5-.86l13 8a1 1 0 0 1 0 1.72l-13 8A1 1 0 0 1 6 20z"
+        />
+      </symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2" />
+        <path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1" />
+      </symbol>
+      <symbol id="github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.15c-3.21.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.97.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.79 1.06.79 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 12 .8Z"
+        />
+      </symbol>
+    </svg>
+    <main>
+      <section class="hero" id="home">
+        <div class="landscape" aria-hidden="true">
+          <img
+            src="valley.png"
+            fetchpriority="high"
+            alt=""
+            width="1672"
+            height="941"
+          />
+          <div class="beacon"></div>
+          <div class="flock"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="water"></div>
+        </div>
+        <header>
+          <a href="#home" class="brand"
+            ><img src="dish.svg" alt="" width="34" height="34" />Pagewire</a
+          >
+          <nav id="nav">
+            <a href="#how">How it works</a>
+            <a href="#playground">Playground</a>
+            <a href="https://github.com/gabecodez/pagewire#readme"
+              >Docs <svg><use href="#external" /></svg
+            ></a>
+          </nav>
+          <a class="github" href="https://github.com/gabecodez/pagewire"
+            ><svg><use href="#github" /></svg>GitHub</a
+          >
+          <button
+            class="menu"
+            aria-label="Menu"
+            aria-controls="nav"
+            aria-expanded="false"
+          >
+            <span></span><span></span>
+          </button>
+        </header>
+        <div class="headline">
+          <h1>Turn websites<br />into <span>APIs.</span></h1>
+          <p>
+            Pagewire is an open-source browser agent that turns<br
+              class="wide"
+            />
+            web pages into local JSON endpoints.
+          </p>
+          <div class="actions">
+            <a class="button" href="#start"
+              >Get started <svg class="arrow"><use href="#arrow" /></svg
+            ></a>
+            <a class="button light" href="#playground"
+              ><svg><use href="#play" /></svg>Try the demo</a
+            >
+          </div>
+        </div>
+        <button
+          class="motion"
+          aria-label="Pause animation"
+          title="Pause animation"
+        >
+          <svg class="pause">
+            <path
+              d="M6 3h4v14H6zm7 0h4v14h-4z"
+              fill="currentColor"
+              stroke="none"
+            />
+          </svg>
+          <svg class="resume"><use href="#play" /></svg>
+        </button>
+      </section>
+
+      <section class="wrap" id="how">
+        <div class="eyebrow">How it works</div>
+        <h2>When the API goes away.</h2>
+        <div class="steps">
+          <article>
+            <svg viewBox="0 0 32 32">
+              <rect x="2" y="5" width="28" height="22" rx="3" />
+              <path d="M2 12h28M7 8.5h1m3 0h1m-4 9h10M8 22h6" />
+            </svg>
+            <h3>Choose a page</h3>
+            <p>
+              Point Pagewire at a site you have permission to automate. If it
+              requires a login, sign in directly in Chromium.
+            </p>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32">
+              <path d="M10 3H3v7m19-7h7v7M3 22v7h7m12 0h7v-7" />
+              <rect x="9" y="10" width="14" height="5" rx="1" />
+              <path d="M9 21h14" />
+            </svg>
+            <h3>Pick your fields</h3>
+            <p>
+              Use CSS selectors to identify repeated rows and the text you need.
+              The agent can follow a next-page link, too.
+            </p>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32">
+              <path
+                d="M12 3H9Q6 3 6 7v5q0 4-4 4 4 0 4 4v5q0 4 3 4h3M20 3h3q3 0 3 4v5q0 4 4 4-4 0-4 4v5q0 4-3 4h-3M13 16h1m4 0h1"
+              />
+            </svg>
+            <h3>Request JSON</h3>
+            <p>
+              Call a local URL from your app. Pagewire opens the page, reads the
+              fields and caches the response for one minute.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="playground" class="wrap">
+        <div class="eyebrow">Playground</div>
+        <h2>From page to JSON.</h2>
+        <p>
+          Choose the fields your app needs. This demo reads the sample below in
+          your browser.
+        </p>
+        <div class="demo">
+          <div class="source">
+            <div class="bar"><span class="dots">● ● ●</span> Sample page</div>
+            <div class="sample">
+              <h3>
+                <img src="dish.svg" alt="" width="26" height="26" />Station
+                directory
+              </h3>
+              <div class="station">
+                <b class="name">Pine Ridge</b
+                ><span class="elevation">1,842 m</span
+                ><span class="signal">Online</span>
+              </div>
+              <div class="station">
+                <b class="name">Lake Echo</b><span class="elevation">906 m</span
+                ><span class="signal offline">Offline</span>
+              </div>
+            </div>
+            <fieldset>
+              <legend>Fields to return</legend>
+              <label><input type="checkbox" value="name" checked />Name</label>
+              <label
+                ><input
+                  type="checkbox"
+                  value="elevation"
+                  checked
+                />Elevation</label
+              >
+              <label
+                ><input type="checkbox" value="status" checked />Status</label
+              >
+            </fieldset>
+          </div>
+          <div class="result">
+            <div class="bar">
+              <b>GET</b> /v1/stations
+              <button data-copy="json" aria-label="Copy JSON">
+                <svg><use href="#copy" /></svg>
+              </button>
+            </div>
+            <pre id="json" aria-live="polite"></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap" id="start">
+        <div class="eyebrow">Get started</div>
+        <h2>Run it locally.</h2>
+        <p>
+          With Git and Node.js 22 or later installed, run these commands in a
+          terminal.
+        </p>
+        <div class="terminal">
+          <button data-copy="commands" aria-label="Copy install commands">
+            <svg><use href="#copy" /></svg>
+          </button>
+          <pre id="commands">
+git clone https://github.com/gabecodez/pagewire.git
+cd pagewire
+npm ci
+npx playwright install chromium
+npm start</pre>
+        </div>
+        <p>
+          Run the printed curl command in another terminal to read the sample
+          stations.
+        </p>
+        <a
+          class="guide"
+          href="https://github.com/gabecodez/pagewire#configure-a-site"
+          >Configure your own site <svg><use href="#external" /></svg
+        ></a>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="#home" class="brand"
+        ><img src="dish.svg" alt="" width="30" height="30" />Pagewire</a
+      >
+      <a href="https://github.com/gabecodez/pagewire/blob/main/LICENSE"
+        >MIT License</a
+      >
+      <a href="https://github.com/gabecodez/pagewire/issues"
+        >Issues <svg><use href="#external" /></svg
+      ></a>
+    </footer>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
